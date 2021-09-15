@@ -1,10 +1,10 @@
 **table of contents**
 
-# start
-# FAQ
-# commands
+* start
+* FAQ
+* commands
 
-# character
-# classes
-# economy
-# combat
+* combat 
+* economy
+* character
+* classes
