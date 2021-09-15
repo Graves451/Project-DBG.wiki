@@ -1,5 +1,3 @@
-**table of contents**
-
 * start
 * FAQ
 * commands
