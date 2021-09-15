@@ -3,7 +3,7 @@
 * [start](https://github.com/Graves451/discord-based-rpg/wiki/start)
 * [FAQ](https://github.com/Graves451/discord-based-rpg/wiki/FAQ)
 * [commands](https://github.com/Graves451/discord-based-rpg/wiki/commands)
-
+> 
 * [combat](https://github.com/Graves451/discord-based-rpg/wiki/combat)
 * [economy](https://github.com/Graves451/discord-based-rpg/wiki/economy)
 * [character](https://github.com/Graves451/discord-based-rpg/wiki/character)
