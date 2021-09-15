@@ -1,13 +1,4 @@
-start
+# character stats
 
-FAQ
+# character weapon
 
-commands
-
-combat
-
-economy
-
-character
-
-classes
