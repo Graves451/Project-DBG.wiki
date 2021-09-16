@@ -11,4 +11,5 @@
 * [economy](https://github.com/Graves451/discord-based-rpg/wiki/economy)
 * [character](https://github.com/Graves451/discord-based-rpg/wiki/character)
 * [classes](https://github.com/Graves451/discord-based-rpg/wiki/classes)
+* [prestige](https://github.com/Graves451/discord-based-rpg/wiki/prestige)
 * [clans](https://github.com/Graves451/discord-based-rpg/wiki/clans)
