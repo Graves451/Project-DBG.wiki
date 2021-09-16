@@ -34,6 +34,10 @@ every time you are being attacked, by either an enemy or a player, you might dod
 
 dodge chance = (defenders_speed - attacker_speed)*5
 
+
+***
+
+
 # enemies
 You will face many enemies throughout your playthrough, the enemies get progressively tougher as the levels go on.
 
