@@ -1,13 +1,1 @@
-start
-
-FAQ
-
-commands
-
-combat
-
-economy
-
-character
-
-classes
+classes are fairly important witn
