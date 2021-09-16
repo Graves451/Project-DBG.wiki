@@ -1,8 +1,9 @@
-**table of contents**
+**getting started**
 
 * [start](https://github.com/Graves451/discord-based-rpg/wiki/start)
 * [FAQ](https://github.com/Graves451/discord-based-rpg/wiki/FAQ)
 * [commands](https://github.com/Graves451/discord-based-rpg/wiki/commands)
+* [progression](https://github.com/Graves451/discord-based-rpg/wiki/progression)
 > 
 **game guide**
 
@@ -10,3 +11,4 @@
 * [economy](https://github.com/Graves451/discord-based-rpg/wiki/economy)
 * [character](https://github.com/Graves451/discord-based-rpg/wiki/character)
 * [classes](https://github.com/Graves451/discord-based-rpg/wiki/classes)
+* [clan](https://github.com/Graves451/discord-based-rpg/wiki/clan)
