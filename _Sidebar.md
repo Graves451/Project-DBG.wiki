@@ -13,3 +13,4 @@
 * [classes](https://github.com/Graves451/discord-based-rpg/wiki/classes)
 * [prestige](https://github.com/Graves451/discord-based-rpg/wiki/prestige)
 * [clans](https://github.com/Graves451/discord-based-rpg/wiki/clans)
+* [items wiki](https://github.com/Graves451/discord-based-rpg/wiki/items-wiki)
