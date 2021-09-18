@@ -1,13 +1,1 @@
-start
-
-FAQ
-
-commands
-
-combat
-
-economy
-
-character
-
-classes
+The economy of Project DBG is quite simple
