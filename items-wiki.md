@@ -1,0 +1,1 @@
+## here's a list of all the items and their uses and stats:
