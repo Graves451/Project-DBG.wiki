@@ -2,7 +2,12 @@ The economy of project DBG is fairly simple, it just has input and output.
 
 ## Earning money
 ### collecting daily and weekly rewards
+you get gold coins for just logging into the game everyday, this is done through the .daily and .weekly of the DBG bot commands. \
+.daily will reward you with 50 gold coins
+.weekly will reward you with 100 gold coins
+
 ### fighting enemies
+fighting enemies, is probably the stable source of gold generation in project DBG, the gold that enemies drop, scales according to the level the enemy is, so when you kill a higher leveled opponent, the amount of gold you get increases expont
 ### fighting bosses
 ### selling items
 
