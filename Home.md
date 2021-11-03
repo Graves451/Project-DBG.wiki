@@ -1,4 +1,4 @@
-Welcome to the discord-based-rpg wiki!
+Welcome to the project DBG wiki!
 
-table of contents:
+
 
